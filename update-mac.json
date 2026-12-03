@@ -1,6 +1,6 @@
 {
-    "version":  "0.3.0",
-    "url":  "https://github.com/danilovruslan1-spec/inkapp-releases/releases/download/mac-v0.3.0/InkApp-mac-0.3.0.zip",
-    "notes":  "Новое: водяной знак. Добавляйте свой текст или логотип на скриншоты — в угол, по центру или узором по всему снимку. Включается в настройках (на Mac — в меню → «Водяной знак…»).",
+    "version":  "0.3.1",
+    "url":  "https://github.com/danilovruslan1-spec/inkapp-releases/releases/download/mac-v0.3.1/InkApp-mac-0.3.1.zip",
+    "notes":  "Непрозрачность водяного знака теперь настраивается ползунком от 0 до 100%.",
     "silent":  true
 }
